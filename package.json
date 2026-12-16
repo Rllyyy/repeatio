@@ -10,7 +10,7 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@hookform/resolvers": "^5.9.2",
+    "@hookform/resolvers": "^7.0.10",
     "@mantine/hooks": "^9.9.0",
     "@mui/material": "^9.6.0",
     "@tailwindcss/vite": "^4.3.5",
